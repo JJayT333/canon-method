@@ -1,0 +1,2 @@
+# one project name per line
+harbor-log

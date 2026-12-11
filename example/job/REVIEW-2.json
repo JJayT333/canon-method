@@ -1,0 +1,15 @@
+{
+  "reviewer": "Sol",
+  "date": "2026-09-15",
+  "card_fingerprint": "4da1339bff27c911ae1e8657812bf02c8fb5dcd35a3b6898f0799890a0dd5820",
+  "reviewed_commit": "work/arrival-form at c58d2aa",
+  "read_only": true,
+  "results": [
+    {"item": 1, "status": "passed", "observed": "Unchanged since the first review. Rerun: passed."},
+    {"item": 2, "status": "passed",
+     "observed": "A delete, a second save with the same id and a change to the slip are each refused, and the stored entry is byte for byte the same afterwards."},
+    {"item": 3, "status": "passed",
+     "observed": "Boat name changed at minute 9: accepted and logged. At minute 11: refused. Slip at minute 1: refused. A different crew member at minute 2: refused."}
+  ],
+  "remaining": ["Not checked: two people saving the same boat in the same second. The owner asked about it on 2026-09-14 and no card covers it yet."]
+}

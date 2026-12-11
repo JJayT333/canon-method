@@ -1,0 +1,9 @@
+m00001	harbor-log	idea	One page where the dock crew logs each arriving boat
+m00002	harbor-log	ruling	A saved arrival is never edited or deleted; mistakes get a correction entry
+m00003	harbor-log	question	Asks what happens when two people log the same boat
+m00004	harbor-log	fact	Slips run A1 through C24, 72 in all
+m00005	harbor-log	correction	The time is the tie-up time the crew types, not the save time
+m00006	harbor-log	order	Build the arrival form
+m00007	harbor-log	order	Review the build, change nothing
+m00008	harbor-log	ruling	Exception: boat name typo fix for ten minutes by the person who logged it
+m00009	harbor-log	answer	Yes

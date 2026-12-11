@@ -1,0 +1,10 @@
+FORM: task
+FAIL 1: Builder: must be one named model (Sol, Astra, Opus, Fable, Carbon or a full model id), not 'whichever model is best'.
+FIX: Write one model on Builder:, such as Opus or claude-opus-5-5, and nothing else on the line.
+FAIL 2: Needs a line: Owner words (YYYY-MM-DD): "the exact words". A card without them is refused.
+FIX: Add a line above ## Done when: Owner words (YYYY-MM-DD): "the exact words", copied from what the owner typed.
+FAIL 5: Deliver to: main is a main or release branch. A worker delivers to a work branch.
+FIX: Name a work branch on Deliver to:, such as work/topic-1210. A worker never delivers to main or a release branch.
+FAIL 6: Expected a unique numbered outcome on this line: - Also make sure nothing can be edited afterwards.
+FIX: Under ## Done when write only numbered lines (1. [test] outcome), one outcome per line. Move notes, bullets and wrapped text above ## Done when or onto the outcome's own line.
+READ: compare each quote with what the owner typed, and each outcome with those words. The script cannot.
